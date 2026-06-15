@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+expenses.db
+
+transactions.csv
+transactions.xlsx
+monthly_report.pdf
+
+.vscode/
