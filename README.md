@@ -1,13 +1,12 @@
 # Expense Tracker Desktop Application
 
-A feature-rich desktop expense tracker built with Python and CustomTkinter.
+A feature-rich desktop expense tracker built with Python.
 
 ## Features
 
 - Add Income and Expenses
 - Edit and Delete Transactions
 - Search Transactions
-- SQLite Database
 - Dashboard with Summary Cards
 - Pie Chart Visualization
 - Monthly Trend Graph
@@ -21,11 +20,9 @@ A feature-rich desktop expense tracker built with Python and CustomTkinter.
 ## Technologies Used
 
 - Python
-- SQLite
-- CustomTkinter
+- Streamlit
 - Pandas
 - Matplotlib
-- ReportLab
 
 ## Project Structure
 
